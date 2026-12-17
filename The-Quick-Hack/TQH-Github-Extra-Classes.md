@@ -17,7 +17,7 @@ Roll 1d6 or choose a profession that best fits your character concept.
 6. Wizard
 
 ---
-# CLASS IDENTITY AT A GLANCE
+## Class Identity At A Glance
 
 This section provides a quick reference for choosing a class during character creation.
 
