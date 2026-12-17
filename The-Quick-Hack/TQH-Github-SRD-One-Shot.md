@@ -1,13 +1,12 @@
 # One-Shot Adventure: The Goblin Cave
 
-Beginner Friendly
-Level 1
-
-Adventure Type: Combat-focused dungeon crawl
-Recommended Party: 2–5 players
-Estimated Duration: 1.5–2 hours
-Setting: A goblin cave outside a small village
-Main Objective: Defeat the Goblin Boss and recover the stolen treasure.
+- Beginner Friendly
+- Level 1
+- Adventure Type: Combat-focused dungeon crawl
+- Recommended Party: 2–5 players
+- Estimated Duration: 1.5–2 hours
+- Setting: A goblin cave outside a small village
+- Main Objective: Defeat the Goblin Boss and recover the stolen treasure.
 
 ## 1. The Premise
 
