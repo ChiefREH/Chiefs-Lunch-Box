@@ -1,5 +1,23 @@
 # RACES
 
+Roll 1d6 or choose an ancestry that fits your character concept.
+
+## Race Index
+
+1. Dwarf
+2. Elf
+3. Gnome
+4. Halfling
+5. Human
+6. The Touched (roll 1d6 again for creature ancestry)
+	1. Dragonborn
+	2. Goliath
+	3. Half-Elf
+	4. Half-Orc
+	5. Orc
+	6. Tiefling
+
+
 ## Language Reference
 
 | Language | Common Speakers                   |
