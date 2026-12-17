@@ -81,7 +81,6 @@
 - Requires ammo to attack at range.
 - Each attack uses 1 piece of ammo.
 - Must have a free hand to load.
-- After combat: recover half your used ammo.
 
 ### Finesse
 - Use **Strength or Dexterity** for attack and damage (choose each weapon).
@@ -105,7 +104,6 @@
 
 ### Thrown
 - Can be thrown as a ranged attack
-- Uses same ability modifier as melee version
 
 ### Two-Handed
 - Requires two hands to use
