@@ -687,14 +687,15 @@ A savage hyena-headed hunter who fights with reckless ferocity and becomes more 
 
 Traits:
 - **Spear Strike:** Jab a nearby enemy with a spear.
-- **Bite and Rend:** Tear into a wounded creature with teeth and claws.
+- **Goblin Archery:** Fire an arrow at a distant enemy with a shortbow. Prefers targets that are difficult to reach in melee.
 - **Rampaging Charge:** Rush toward the nearest wounded enemy and attack with increased ferocity.
 
-Combat AI: 
-- **Trigger:** Blood scent
-- **Target:** Weakest
-- **Method:** Frenzied melee
-- **Duration:** Until no prey remains
+Combat AI:
+
+- **Trigger:** Blood scent or enemy spotted.
+- **Target:** Weakest visible enemy.
+- **Method:** Ranged archery, followed by aggressive melee.
+- **Duration:** Until no prey remains.
 
 ### 28. Goblin Boss
 
