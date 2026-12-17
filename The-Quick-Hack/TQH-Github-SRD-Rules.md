@@ -6,12 +6,34 @@ Roll a d20, add applicable Ability modifiers, Skill bonuses, and other bonuses, 
 
 ## Difficulty Class (DC)
 
-Enemy DCs are listed in their stat blocks as Armor Class (AC). If a roll is required and no DC is specified, use DC 12.
+Difficulty Class (DC) determines how challenging an action or task is to accomplish. Use the following table to determine the appropriate DC based on the difficulty of the task.
 
-- **Success:** The result equals or exceeds the DC.
-- **Failure:** The result is below the DC.
+|Difficulty|DC|
+|---|---|
+|Very Easy|5|
+|Easy|10|
+|Medium|15|
+|Hard|20|
+|Very Hard|25|
+|Nearly Impossible|30|
 
-Interpret the outcome in the context of the scene and keep the story moving.
+When playing without a DM, use these guidelines to determine the DC of an action. Consider the circumstances, difficulty, and intended outcome of the action.
+
+- **Default DC:** If an action requires a roll and no DC is specified, use **DC 12**.
+- **Success:** The roll meets or exceeds the DC. Resolve the action successfully.
+- **Failure:** The roll is below the DC. Resolve an appropriate consequence or complication.
+
+Use your best judgment to determine outcomes fairly and consistently. Let the situation guide the consequences of success or failure, and keep the story moving.
+
+## Armor Class (AC)
+
+Armor Class (AC) determines how difficult a character or creature is to hit with an attack.
+
+- **Player Characters:** AC is calculated as 10 + their DEX score.
+- **Bonuses:** Apply any additional AC bonuses from armor, shields, abilities, spells, or other effects.
+- **Enemies:** Use the AC listed in their stat block.
+
+When an attack roll meets or exceeds the target's AC, the attack hits. Otherwise, it misses.
 
 ## Critical Hits
 
