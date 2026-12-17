@@ -6,7 +6,7 @@ Roll a d20, add applicable Ability modifiers, Skill bonuses, and other bonuses, 
 
 ## Difficulty Class (DC)
 
-Enemy DCs are listed in their stat blocks. If a roll is required and no DC is specified, use DC 12.
+Enemy DCs are listed in their stat blocks as Armor Class (AC). If a roll is required and no DC is specified, use DC 12.
 
 - **Success:** The result equals or exceeds the DC.
 - **Failure:** The result is below the DC.
