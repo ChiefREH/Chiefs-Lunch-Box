@@ -5,6 +5,17 @@ The following classes represent six different approaches to adventure. Each has 
 >**Design Note:** I based these Classes loosely on the DND cartoon from 1983-85.
 >The starting equipment is only a recommendation and not a limitation.
 
+## Class Index
+
+Roll 1d6 or choose a profession that best fits your character concept.
+
+1. Artificer
+2. Barbarian
+3. Cavalier
+4. Ranger
+5. Thief
+6. Wizard
+
 ---
 # CLASS IDENTITY AT A GLANCE
 
