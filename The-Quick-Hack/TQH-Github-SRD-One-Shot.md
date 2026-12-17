@@ -2,7 +2,8 @@
 
 - Beginner friendly
 - Combat focused
-- Level 11.5–2 hours
+- Level 1
+- Time: 1.5–2 hours
 
 Players: 2–5 Setting: A goblin cave outside a small village Objective: Defeat the goblin leader and recover the stolen treasure.
 
