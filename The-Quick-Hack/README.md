@@ -1,6 +1,6 @@
 # THE QUICK HACK
 
-### By ChiefREH
+### By ChiefREH © 2026
 
 ## What?
 
