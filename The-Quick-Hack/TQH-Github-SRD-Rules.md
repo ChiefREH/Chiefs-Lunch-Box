@@ -78,6 +78,8 @@ Players can spend Luck Points in the following ways:
 - **Add a d6:** After making an attack roll, Ability check, or saving throw, spend 1 Luck Point to roll a d6 and add it to the d20 result.
 - **Donate:** Give a Luck Point to an ally to use on their turn.
 
+>**Design Note:** I borrowed this from the Dungeon Master's Guide Optional Rules.
+
 ---
 
 # CHARACTER CREATION
