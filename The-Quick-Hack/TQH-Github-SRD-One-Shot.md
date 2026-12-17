@@ -311,12 +311,6 @@ Keep these basic rules handy.
 5. Roll damage.
     
 
-### Initiative
-
-At the beginning of combat, everyone rolls initiative.
-
-Players and enemies take turns from highest initiative to lowest.
-
 ### Enemy Behavior
 
 - Goblin Minions: Weaker enemies that support the other goblins.
