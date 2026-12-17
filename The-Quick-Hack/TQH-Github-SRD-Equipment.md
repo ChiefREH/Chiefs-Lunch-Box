@@ -2,7 +2,7 @@
 
 >**Design Note:** Keeping it simple for the sake of time.
 
-## Simple Weapons
+## Simple Weapon Bonus By Narrative Quality
 
 | Quality  | Attack Bonus | Examples                                                                                                                                                  |
 | :------- | :----------: | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -11,7 +11,7 @@
 | Improved |      +2      | Weapons crafted by skilled artisans, balanced for better handling, reinforced for durability, or adapted for a particular fighting style.                 |
 | Refined  |      +3      | Masterwork weapons of exceptional craftsmanship, forged from rare materials, bearing generations of expertise or the personal touch of a legendary smith. |
 
-## Simple Armor
+## Simple Armor Bonus By Narrative Quality
 
 | Quality    | Defense Bonus | Examples                                              |
 | :--------- | :-----------: | :---------------------------------------------------- |
