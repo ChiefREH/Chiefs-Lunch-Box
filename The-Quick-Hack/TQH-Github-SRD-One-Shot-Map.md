@@ -1,6 +1,6 @@
                          THE GOBLIN CAVE
                     COMPLETE DUNGEON LAYOUT
-==================================================================
+======================================================
 
                               NORTH
                                 ^
@@ -39,9 +39,9 @@
           #              |          |                    #
           #              +----------+                    #
           ####################  ##########################
-                               |
+                               ||
                           HEAVY DOOR
-                               |
+                               ||
           ################################################
           #                                              #
           #              3. TREASURE CHAMBER              #
@@ -97,22 +97,22 @@
                                |
                              VILLAGE
 
-====================================================
-                           MAP LEGEND
-====================================================
 
-  #           Cave wall
-  G1 / G2     Goblin Warriors
-  G3          Goblin Minion
-  BOSS        Goblin Boss
-  O           Owlbear
-  +------+    Object, furniture, or obstacle
-  |           Corridor / passage
-  Heavy Door  Entrance to Boss Chamber
+# MAP LEGEND
 
-==================================================================
-                       ENCOUNTER SUMMARY
-==================================================================
+```text
+#           Cave wall
+G1 / G2     Goblin Warriors
+G3          Goblin Minion
+BOSS        Goblin Boss
+O           Owlbear
++------+    Object, furniture, or obstacle
+|           Corridor / passage
+||          Heavy Door  Entrance to Boss Chamber
+```
+
+# ENCOUNTER SUMMARY
+
 
   1. Cave Entrance
      2 Goblin Warriors
@@ -132,4 +132,3 @@
   5. Beast's Den (Optional)
      1 Owlbear
 
-==================================================================
