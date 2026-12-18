@@ -97,18 +97,18 @@
                                |
                              VILLAGE
 
-==================================================================
+====================================================
                            MAP LEGEND
-==================================================================
+====================================================
 
-#           Cave wall
- - G1 / G2     Goblin Warriors
- - G3          Goblin Minion
- - BOSS        Goblin Boss
- - O           Owlbear
- -  +------+    Object, furniture, or obstacle
- -  |           Corridor / passage
- -  Heavy Door  Entrance to Boss Chamber
+  #           Cave wall
+  G1 / G2     Goblin Warriors
+  G3          Goblin Minion
+  BOSS        Goblin Boss
+  O           Owlbear
+  +------+    Object, furniture, or obstacle
+  |           Corridor / passage
+  Heavy Door  Entrance to Boss Chamber
 
 ==================================================================
                        ENCOUNTER SUMMARY
