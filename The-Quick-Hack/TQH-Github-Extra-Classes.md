@@ -4,6 +4,7 @@ The following classes represent six different approaches to adventure. Each has 
 
 >**Design Note:** I based these Classes loosely on the DND cartoon from 1983-85.
 >The starting equipment is only a recommendation and not a limitation.
+>I borrowed the equipment load-out format from video games like BF6.
 
 ## Class Index
 
@@ -21,14 +22,14 @@ Roll 1d6 or choose a profession that best fits your character concept.
 
 This section provides a quick reference for choosing a class during character creation.
 
-| Class     | Narrative Role         | Defining Ability   |
-| --------- | ---------------------- | ------------------ |
-| Artificer | Inventor and maker     | Inspired Invention |
-| Barbarian | Untamed warrior        | Primal Fury        |
-| Cavalier  | Knight and protector   | Oath of Protection |
-| Ranger    | Wilderness wanderer    | Trailwise          |
-| Thief     | Shadow and opportunist | Shadowcraft        |
-| Wizard    | Arcane scholar         | Arcane Insight     |
+| Class     | HP  | Narrative Role         | Defining Ability   |
+| --------- | :-: | ---------------------- | ------------------ |
+| Artificer |  8  | Inventor and maker     | Inspired Invention |
+| Barbarian | 12  | Untamed warrior        | Primal Fury        |
+| Cavalier  | 10  | Knight and protector   | Oath of Protection |
+| Ranger    | 10  | Wilderness wanderer    | Trailwise          |
+| Thief     |  6  | Shadow and opportunist | Shadowcraft        |
+| Wizard    |  6  | Arcane scholar         | Arcane Insight     |
 
 ## 1. Artificer
 
