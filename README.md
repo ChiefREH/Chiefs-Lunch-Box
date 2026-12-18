@@ -9,3 +9,5 @@
 - This is done according to the true ritual laid down by Scotti the Enginseer.
 - A libation should be offered.
 - If this sequence is properly observed the engines may be brought to full activation by depressing the large panel marked "ON".
+
+>ref: Lexicanum of the Adeptus Mechanicus
